@@ -15,7 +15,7 @@ A lazy but smart fella who deeply cares about the future of AI. Probably too dee
 ## Skills
 - Procrastination (often from comfort zone)
 - Building things that should work (in theory)
-- Scheming ideas that might be risky (but iotoc)
+- Scheming ideas that might be risky (but ironic)
 
 ## Main Projects
 
