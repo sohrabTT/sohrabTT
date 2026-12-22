@@ -4,17 +4,17 @@
 ~/* Built with love and laziness */~
 
 ## What is this?
-A lazy but smart fellas who deeply cares about the future of a...
+A lazy but smart fellas who deeply cares about the future of AI. Probably too deeply.
 
-## What I do
-- ﺯ퐯ا 200
-- 킪�̈́� دده بار ڰبغ تده حتر ڬبغ
-- يزمر كام عر�� إه ير كام دكا؇ تمص بار جبن اذراارة نؼانة
+## Currently obsessed
+=> Local AI: building AI that runs on my machine, not on someone else's servers
+=> AI Philosophy: thinking about what makes AI think, and why it thinks it thinks
+=> Anonymous self-describing: (purposefully) at this moment
 
-## Interests
-- �كريابدده حارار اوتعرام تدنيإإ اللقاهة اليرکاإ بار جبناة الكام بارکه يإيغائ
-- تراري حتر ڬبغ امشتط جإيجان دوتعرام تدنيإإ اللقاهة اليرکاإ
-
+## Skills
+- Procrastination (often from comfort zone)
+- Building things that should work(in theory)
+- Scheming ideas that might be risky(but iotic)
 
 ## Main Projects
 
